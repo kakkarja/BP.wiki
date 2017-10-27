@@ -21,4 +21,4 @@
 ![pic9](https://github.com/kakkarja/BP/blob/master/BP_pics/Screenshot%20(9).png)
 
 ## Note:
-**You can also use NotePad to create a story without even use Story Maker, but you must notice the format so that Blessing Project can give appropriate position interface. You can go to 'Bless_story' folder in your 'Documents' folder and take a look at one of the stories that already made. Have Fun and GBU.** 
+**You can also use NotePad to create a story without even use Story Maker, but you must notice the format so that Blessing Project can give appropriate position interface. You can go to 'Bless_story' folder and take a look at one of the stories that already made. Have Fun and GBU.** 
